@@ -74,7 +74,7 @@ const V={
   <section class="band off1"><h2>${t(A.offH)}</h2><p class="lead">${t(A.off)}</p></section>`},
 
  contact(){const C=L.contact;return `<section class="band hd1 ctp"><h1 tabindex="-1">${t(C.h)}</h1><p class="lead">${t(C.p)}</p>
-  <dl><div><dt>${t(C.emailL)}</dt><dd data-w="email"></dd></div><div><dt>LinkedIn</dt><dd><a href="${C.li}" target="_blank" rel="noopener">linkedin.com/in/gloriagrangeia</a></dd></div><div><dt>${t(C.cvH)}</dt><dd data-w="cv"></dd></div></dl>
+  <dl><div><dt>${t(C.emailL)}</dt><dd data-w="email"></dd></div><div><dt>LinkedIn</dt><dd><a href="${C.li}" target="_blank" rel="noopener">linkedin.com/in/gloria-grangeia</a></dd></div><div><dt>${t(C.cvH)}</dt><dd data-w="cv"></dd></div></dl>
   <p><a class="go" href="#/chat">${t(C.chat)}</a></p></section>`},
 
  chat(){return `<section class="band talk"><div class="th"><h1 tabindex="-1">${t(L.home.chatH)}</h1><button type="button" class="b2" id="cmap" data-a="map" aria-expanded="${open}" aria-controls="layer">${t(U.map)}</button></div><p class="guided">${t(U.guided)}</p>
